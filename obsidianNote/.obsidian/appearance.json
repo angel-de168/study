@@ -1,0 +1,8 @@
+{
+  "showRibbon": true,
+  "showViewHeader": false,
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "custom"
+  ]
+}

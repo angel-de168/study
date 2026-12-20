@@ -1,0 +1,19 @@
+{
+  "readableLineLength": false,
+  "defaultViewMode": "source",
+  "showInlineTitle": false,
+  "strictLineBreaks": false,
+  "showLineNumber": false,
+  "showIndentGuide": true,
+  "spellcheck": false,
+  "foldHeading": false,
+  "foldIndent": false,
+  "userIgnoreFilters": [
+    "03_Library/AgentGuide/apps/",
+    "03_Library/AgentGuide/tests/",
+    "03_Library/AgentGuide/scripts/",
+    "03_Library/AgentGuide/resources/",
+    "03_Library/llm-universe/data_base/",
+    "03_Library/llm-universe/notebook/"
+  ]
+}

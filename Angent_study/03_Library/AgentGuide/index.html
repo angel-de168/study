@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>AgentGuide | AI Agent 学习路线、项目实战与面试指南</title>
+    <meta name="description" content="AgentGuide 是面向中文开发者的 AI Agent 开源学习指南，系统覆盖 Agent Loop、RAG、上下文工程、MCP、Memory、评测、项目实战与大模型求职面试。">
+    <meta name="author" content="阿东玩AI">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#f4f7f5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101713" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <meta name="application-name" content="AgentGuide">
+
+    <link rel="canonical" href="https://adongwanai.github.io/AgentGuide/">
+    <link rel="alternate" hreflang="zh-CN" href="https://adongwanai.github.io/AgentGuide/">
+    <link rel="alternate" hreflang="x-default" href="https://adongwanai.github.io/AgentGuide/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="assets/agentguide-learning-map.svg" as="image" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/site.css?v=20260727">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="AgentGuide">
+    <meta property="og:url" content="https://adongwanai.github.io/AgentGuide/">
+    <meta property="og:title" content="AgentGuide | AI Agent 学习路线、项目实战与面试指南">
+    <meta property="og:description" content="从 Agent 原理、RAG 与上下文工程，到项目交付、评测与求职面试，一站式构建可落地的 AI Agent 能力。">
+    <meta property="og:image" content="https://adongwanai.github.io/AgentGuide/assets/agentguide-social.png">
+    <meta property="og:image:secure_url" content="https://adongwanai.github.io/AgentGuide/assets/agentguide-social.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="AgentGuide AI Agent 学习地图">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AgentGuide | AI Agent 学习路线、项目实战与面试指南">
+    <meta name="twitter:description" content="系统学习 AI Agent，完成可评测项目，并准备大模型面试。">
+    <meta name="twitter:image" content="https://adongwanai.github.io/AgentGuide/assets/agentguide-social.png">
+    <meta name="twitter:image:alt" content="AgentGuide AI Agent 学习地图">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://adongwanai.github.io/AgentGuide/#website",
+          "url": "https://adongwanai.github.io/AgentGuide/",
+          "name": "AgentGuide",
+          "alternateName": "AI Agent 开发与求职指南",
+          "inLanguage": "zh-CN",
+          "description": "面向中文开发者的 AI Agent 开源学习、项目实战与求职面试指南",
+          "publisher": { "@id": "https://adongwanai.github.io/AgentGuide/#author" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://adongwanai.github.io/AgentGuide/#author",
+          "name": "阿东玩AI",
+          "url": "https://github.com/adongwanai",
+          "sameAs": [
+            "https://github.com/adongwanai",
+            "https://space.bilibili.com/297247087",
+            "https://www.xiaohongshu.com/user/profile/5f310fd50000000001009df5"
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://adongwanai.github.io/AgentGuide/#collection",
+          "url": "https://adongwanai.github.io/AgentGuide/",
+          "name": "AgentGuide AI Agent 学习资源库",
+          "isPartOf": { "@id": "https://adongwanai.github.io/AgentGuide/#website" },
+          "about": ["AI Agent", "RAG", "上下文工程", "MCP", "大模型面试"],
+          "inLanguage": "zh-CN",
+          "dateModified": "2026-07-27",
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "learn-workbuddy",
+                "url": "https://github.com/adongwanai/learn-workbuddy"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "2026 Agent 求职通关路线",
+                "url": "https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/agent-job-ready-roadmap-2026.md"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AI 面经题库",
+                "url": "https://adongwanai.github.io/AgentGuide/interview/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Vibe Research AI 科研指南",
+                "url": "https://adongwanai.github.io/AgentGuide/research/"
+              }
+            ]
+          }
+        }
+      ]
+    }
+    </script>
+    <script>
+        (() => {
+            try {
+                const saved = localStorage.getItem('agentguide-theme');
+                const preferred = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved : preferred;
+            } catch {
+                document.documentElement.dataset.theme = 'light';
+            }
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="site-header" data-site-header>
+        <nav class="shell nav-bar" aria-label="主导航">
+            <a class="brand" href="/AgentGuide/">
+                <span class="brand-mark" aria-hidden="true">AG</span>
+                <span>AgentGuide</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#roadmap">学习路线</a></li>
+                <li><a href="#resources">资源库</a></li>
+                <li><a href="#featured">项目实战</a></li>
+                <li><a href="/AgentGuide/research/">科研指南</a></li>
+                <li><a href="/AgentGuide/interview/">面经题库</a></li>
+                <li><a href="https://adongwanai.github.io/adong-ai-daily/" target="_blank" rel="noopener noreferrer">AI 日报</a></li>
+                <li><a href="https://adongwanai.github.io/hf-daily-papers/" target="_blank" rel="noopener noreferrer">每日论文</a></li>
+                <li><a href="https://adongwanai.github.io/follow-rsi/" target="_blank" rel="noopener noreferrer">Follow RSI</a></li>
+                <li><a href="https://github.com/adongwanai/adong-media-desk" target="_blank" rel="noopener noreferrer">IP 工作台</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-button" type="button" data-search-trigger aria-label="搜索资源" title="搜索资源 (Ctrl/⌘ K)">
+                    <span aria-hidden="true">⌕</span>
+                </button>
+                <button class="icon-button" type="button" data-theme-toggle aria-label="切换深浅色主题" title="切换主题">
+                    <span data-theme-icon aria-hidden="true">◐</span>
+                </button>
+                <a class="github-button" href="https://github.com/adongwanai/AgentGuide" target="_blank" rel="noopener noreferrer">
+                    <span>GitHub</span>
+                    <span data-github-stars aria-label="GitHub stars"></span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <img class="hero-map" src="assets/agentguide-learning-map.svg" alt="AgentGuide 从概念、Agent Loop、工具、上下文到评测与作品集的学习地图" width="1120" height="720" fetchpriority="high">
+            <div class="hero-shade" aria-hidden="true"></div>
+            <div class="shell hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">开源 AI Agent 学习与求职指南</p>
+                    <h1 id="hero-title">把 Agent 学懂，<br>把项目真正做出来</h1>
+                    <p class="hero-description">从核心原理到生产实践，再到面试表达，用一条清晰路径完成能力闭环。</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="https://github.com/adongwanai/AgentGuide/blob/main/docs/00-getting-started/README.md">从学习地图开始</a>
+                        <a class="button button-secondary" href="#resources">浏览全部资源</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="signal-band" aria-label="AgentGuide 数据概览">
+            <div class="shell signal-grid">
+                <div><strong data-resource-total>120+</strong><span>学习文档与项目</span></div>
+                <div><strong>12,960</strong><span>AI 面试题</span></div>
+                <div><strong data-github-forks>实时</strong><span>GitHub Forks</span></div>
+                <div><strong>100w+</strong><span>全网技术受众</span></div>
+            </div>
+        </aside>
+
+        <section class="finder section" id="resources" aria-labelledby="finder-title">
+            <div class="shell">
+                <div class="section-heading finder-heading">
+                    <div>
+                        <h2 id="finder-title">先找到你现在需要的</h2>
+                        <p>搜索 120+ 篇指南、项目和资源，按学习阶段与主题快速收敛。</p>
+                    </div>
+                    <a class="text-link" href="https://github.com/adongwanai/AgentGuide/tree/main/docs" target="_blank" rel="noopener noreferrer">查看 GitHub 文档目录 <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="search-workspace">
+                    <label class="search-field" for="resource-search">
+                        <span class="search-glyph" aria-hidden="true">⌕</span>
+                        <input id="resource-search" type="search" placeholder="搜索 Agent、RAG、MCP、评测、面试..." autocomplete="off" spellcheck="false">
+                        <kbd>⌘ K</kbd>
+                    </label>
+
+                    <div class="category-tabs" id="category-tabs" role="group" aria-label="资源分类">
+                        <button type="button" class="category-tab is-active" data-category="全部">全部</button>
+                    </div>
+
+                    <div class="filter-row">
+                        <label>
+                            <span>内容类型</span>
+                            <select id="type-filter"><option value="全部">全部类型</option></select>
+                        </label>
+                        <label>
+                            <span>学习深度</span>
+                            <select id="level-filter">
+                                <option value="全部">全部深度</option>
+                                <option value="入门">入门</option>
+                                <option value="进阶">进阶</option>
+                                <option value="高阶">高阶</option>
+                                <option value="通用">通用</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>排序方式</span>
+                            <select id="sort-filter">
+                                <option value="recommended">推荐优先</option>
+                                <option value="updated">最近更新</option>
+                                <option value="shortest">短阅读优先</option>
+                            </select>
+                        </label>
+                        <button class="clear-filters" id="clear-filters" type="button">清除筛选</button>
+                    </div>
+                </div>
+
+                <div class="results-toolbar" aria-live="polite">
+                    <p id="results-summary">正在整理资源...</p>
+                    <p class="results-hint">支持标题、简介、主题标签与分类联合搜索</p>
+                </div>
+
+                <div class="resource-grid" id="resource-grid" aria-live="polite" aria-busy="true">
+                    <div class="resource-skeleton"></div>
+                    <div class="resource-skeleton"></div>
+                    <div class="resource-skeleton"></div>
+                    <div class="resource-skeleton"></div>
+                </div>
+
+                <div class="empty-state" id="empty-state" hidden>
+                    <strong>没有找到匹配内容</strong>
+                    <p>换一个关键词，或者清除部分筛选条件。</p>
+                    <button class="button button-secondary" type="button" data-empty-reset>重置筛选</button>
+                </div>
+
+                <div class="error-state" id="error-state" hidden>
+                    <strong>资源索引暂时没有加载成功</strong>
+                    <p>可以刷新页面重试，或者直接前往 GitHub 文档目录。</p>
+                    <a class="button button-secondary" href="https://github.com/adongwanai/AgentGuide/tree/main/docs">打开文档目录</a>
+                </div>
+
+                <div class="load-more-wrap">
+                    <button class="button button-secondary" id="load-more" type="button" hidden>显示更多</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured section section-tint" id="featured" aria-labelledby="featured-title">
+            <div class="shell">
+                <div class="section-heading stacked-heading">
+                    <h2 id="featured-title">值得先做的四件事</h2>
+                    <p>不从工具列表开始。先跑通最小闭环，再把结果变成可验证、可复盘、可展示的项目。</p>
+                </div>
+
+                <div class="featured-grid">
+                    <article class="feature-project feature-project-primary">
+                        <div>
+                            <span class="feature-index">阿东作品</span>
+                            <h3>learn-workbuddy</h3>
+                            <p>从 0 搭建 Desktop Agent Harness，系统复现 Agent Loop、长期记忆、Sidecar、权限审计与真实模型评测。</p>
+                        </div>
+                        <a href="https://github.com/adongwanai/learn-workbuddy" target="_blank" rel="noopener noreferrer">打开项目 <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="feature-project feature-project-map">
+                        <div>
+                            <span class="feature-index">快速开始</span>
+                            <h3>7 天建立 Agent 最小闭环</h3>
+                            <p>理解 Agent 与 Workflow 的边界，完成工具调用、状态与最小评测。</p>
+                        </div>
+                        <a href="https://github.com/adongwanai/AgentGuide/blob/main/docs/00-getting-started/02-first-7-days.md">查看计划 <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="feature-project">
+                        <div>
+                            <span class="feature-index">项目方法</span>
+                            <h3>把 Demo 做成简历项目</h3>
+                            <p>补齐 Spec、Trace、Eval、消融实验与结果表达，让项目经得住追问。</p>
+                        </div>
+                        <a href="https://github.com/adongwanai/AgentGuide/blob/main/docs/03-practice/05-ship-agent-project.md">查看方法 <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="feature-project">
+                        <div>
+                            <span class="feature-index">求职路线</span>
+                            <h3>2026 Agent 求职通关路线</h3>
+                            <p>按岗位目标组织 Agent Loop、Harness、Skills、Eval 与项目产出。</p>
+                        </div>
+                        <a href="https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/agent-job-ready-roadmap-2026.md">进入路线 <span aria-hidden="true">↗</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="roadmap section" id="roadmap" aria-labelledby="roadmap-title">
+            <div class="shell roadmap-layout">
+                <div class="roadmap-intro">
+                    <h2 id="roadmap-title">一条路线，四类交付物</h2>
+                    <p>学习的终点不是看完，而是能运行、能评测、能解释，也能在面试里讲清取舍。</p>
+                    <div class="roadmap-switch" role="group" aria-label="学习路线选择">
+                        <button type="button" class="is-active" data-route="developer">开发工程师</button>
+                        <button type="button" data-route="algorithm">算法工程师</button>
+                    </div>
+                    <a class="text-link" id="route-link" href="https://github.com/adongwanai/AgentGuide/blob/main/docs/05-roadmaps/learning-roadmap-development.md">查看完整开发路线 <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <ol class="roadmap-steps" id="roadmap-steps">
+                    <li>
+                        <span>理解边界</span>
+                        <div><strong>Agent Loop 与 Workflow</strong><p>明确状态、动作、观察与停止条件。</p></div>
+                    </li>
+                    <li>
+                        <span>做出系统</span>
+                        <div><strong>工具、上下文与记忆</strong><p>让工具可治理，让上下文可控制。</p></div>
+                    </li>
+                    <li>
+                        <span>证明质量</span>
+                        <div><strong>Trace、Replay 与 Eval</strong><p>用案例集和指标证明改动有效。</p></div>
+                    </li>
+                    <li>
+                        <span>完成表达</span>
+                        <div><strong>Demo、README 与面试话术</strong><p>把架构决策、实验与结果讲清楚。</p></div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="portals section" aria-labelledby="portals-title">
+            <div class="shell">
+                <div class="section-heading stacked-heading">
+                    <h2 id="portals-title">独立专题站与每日追踪账本</h2>
+                    <p>科研、刷题、每日行业情报与自进化论文追踪各自独立成站，按需直达。</p>
+                </div>
+
+                <div class="portal-layout">
+                    <a class="portal portal-research" href="/AgentGuide/research/">
+                        <div>
+                            <span>Vibe Research</span>
+                            <h3>从 Idea 到论文投稿</h3>
+                            <p>调研、代码、图表、写作、审稿与 Rebuttal 的完整工作流。</p>
+                        </div>
+                        <strong>进入科研指南 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-interview" href="/AgentGuide/interview/">
+                        <div>
+                            <span>InterviewGuide</span>
+                            <h3>12,960 道 AI 面试题</h3>
+                            <p>按公司、知识点与频次刷题，收藏重点并记录完成进度。</p>
+                        </div>
+                        <strong>进入面经题库 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-research" href="https://adongwanai.github.io/adong-ai-daily/" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span>Adong AI Daily · 每日 09:00 更新</span>
+                            <h3>阿东 AI 行业情报账本</h3>
+                            <p>直连 X 建设者、播客、GitHub/HN 与 9 家中文源，跨源去重 + 一线工程趋势判断。</p>
+                        </div>
+                        <strong>打开今日早报 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-interview" href="https://adongwanai.github.io/hf-daily-papers/" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span>HF Daily Papers · 每日论文深读</span>
+                            <h3>Hugging Face 论文账本</h3>
+                            <p>去套话提炼每日最新论文的问题、机制与定量指标，支持跨月检索与专题综述。</p>
+                        </div>
+                        <strong>进入论文账本 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-research" href="https://adongwanai.github.io/follow-rsi/" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span>Follow RSI · 人工审核证据库</span>
+                            <h3>递归自我改进与 Harness 演化</h3>
+                            <p>追踪 Agent 如何基于执行反馈改进提示、工具、技能与架构，附留出集与迁移证据核验。</p>
+                        </div>
+                        <strong>进入 Follow RSI <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-research" href="https://github.com/adongwanai/adong-media-desk" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span>Adong IP Desk · DeepSeek Harness 插件</span>
+                            <h3>阿东个人 IP 创作工作台</h3>
+                            <p>把选题雷达、原生 Agent 写稿去 AI 味、30 套公众号/小红书排版、口播录剪与 11 平台复盘装进本地工作台。</p>
+                        </div>
+                        <strong>获取开源工作台 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                    <a class="portal portal-interview" href="https://github.com/adongwanai/adong-skills" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span>adong-skills · 即插即用工作流</span>
+                            <h3>9 款自包含实战 Agent Skills</h3>
+                            <p>适配 Claude Code / Codex / Antigravity：含 Agent 求职面试包、顶会审稿去 AI 味与日报生成。</p>
+                        </div>
+                        <strong>获取 Skills 库 <span aria-hidden="true">↗</span></strong>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="community section" id="community" aria-labelledby="community-title">
+            <div class="shell community-layout">
+                <div>
+                    <h2 id="community-title">把优质中文 Agent 内容一起做扎实</h2>
+                    <p>AgentGuide 完全开源。发现过时内容、失效引用或值得补充的实践，欢迎直接提交 Issue 与 PR。</p>
+                </div>
+                <div class="community-actions">
+                    <a class="button button-primary" href="https://github.com/adongwanai/AgentGuide" target="_blank" rel="noopener noreferrer">Star AgentGuide</a>
+                    <a class="button button-secondary" href="https://github.com/adongwanai/AgentGuide/issues" target="_blank" rel="noopener noreferrer">提交建议</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-layout">
+            <div>
+                <a class="brand footer-brand" href="/AgentGuide/">
+                    <span class="brand-mark" aria-hidden="true">AG</span>
+                    <span>AgentGuide</span>
+                </a>
+                <p>AI Agent 学习、项目实战与求职面试指南。</p>
+            </div>
+            <nav class="footer-links" aria-label="页脚导航">
+                <a href="https://github.com/adongwanai/AgentGuide">GitHub</a>
+                <a href="/AgentGuide/research/">科研指南</a>
+                <a href="/AgentGuide/interview/">面经题库</a>
+                <a href="https://github.com/adongwanai/AgentGuide/blob/main/CONTRIBUTING.md">参与贡献</a>
+            </nav>
+            <p class="copyright">© 2026 阿东玩AI · AgentGuide</p>
+        </div>
+    </footer>
+
+    <noscript>
+        <div class="noscript-notice">资源筛选需要启用 JavaScript。全部文档仍可在 GitHub 仓库中访问。</div>
+    </noscript>
+    <script src="assets/site.js?v=20260727" defer></script>
+</body>
+</html>

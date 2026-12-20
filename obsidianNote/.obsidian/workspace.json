@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "d3dc59693e8dc12f",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5b71076f0060f2e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0489c3a3c15d3fff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "基本操作.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "基本操作"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c34bd885a1dd9c7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "094b7b71db9a11e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b824720398330867",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2db4c9061c739af1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "026d437b09e43bf0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 391.5
+  },
+  "right": {
+    "id": "11aac6258da1900d",
+    "type": "split",
+    "children": [
+      {
+        "id": "1719d44632db6438",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9102f455ffe6cd8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MES系统/电炉LFRH连铸炉次信息调整.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "509dc260c9a71038",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MES系统/电炉LFRH连铸炉次信息调整.md",
+                "linksCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "77e91d334ba2b169",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "ece6efec42c1d553",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "dab30cdae0ecc79a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "基本操作.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "77e91d334ba2b169",
+  "lastOpenFiles": [
+    "基本操作.md",
+    "One.md",
+    "MES系统/电炉问题排查.md",
+    "MES系统/4工序分页展示投料不显示值.md",
+    "MES系统/28.平整进度调整.md",
+    "MES系统/RH调整时长单位hour-s.md",
+    "质检系统/对接MES平整分卷推送子钢卷信息.md",
+    "质检系统/给MES推送钢卷整合数据bug.md",
+    "质检系统/已完成/10.调整封签编号的位数限制.md",
+    "质检系统/已完成/11.慢sql的分析.md",
+    "质检系统/已完成/12.pda误操作合样.md",
+    "质检系统/【定价产品外销】新增定价产品外销页面及附属功能.md",
+    "质检系统/待测试：取样单不存在-合样单的更新.md",
+    "安全监控系统/安全预警气体监测大屏.md",
+    "质检系统/更新炉号问题.md",
+    "质检系统/质检进度-检验时长问题.md",
+    "MES系统/PDA钢卷综合判定-解除暂留.md",
+    "MES系统/已完成/31.热轧产出-板坯号修改调整.md",
+    "MES系统/已完成/30.金蝶出入库.md",
+    "MES系统/已完成/29.连铸前后炉功能.md",
+    "MES系统/已完成/24.电炉LFRH连铸炉次信息调整.md",
+    "MES系统/已完成/25.炉次跟踪调整.md",
+    "MES系统/已完成/15.开放电炉LFRH连铸的基本信息编辑.md",
+    "MES系统/已完成/16.炉次工序字段调整.md",
+    "MES系统/已完成/27.钢卷综合判定-批量暂留.md",
+    "MES系统/已完成/26.工序编辑位数限制.md",
+    "未命名.base",
+    "无人值守-停车场/已完成",
+    "质检系统/已完成",
+    "MES系统/已完成",
+    "安全监控系统",
+    "质检系统",
+    "MES系统",
+    "无人值守-停车场",
+    "未命名.canvas"
+  ]
+}

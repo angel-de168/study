@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "d3dc59693e8dc12f",
+    "type": "split",
+    "children": [
+      {
+        "id": "a356b27a9db27b8b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "93cd597cd65c7bab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "python-100-days/Python学习资源汇总.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Python学习资源汇总"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c34bd885a1dd9c7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "094b7b71db9a11e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b824720398330867",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2db4c9061c739af1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "026d437b09e43bf0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 391.5
+  },
+  "right": {
+    "id": "11aac6258da1900d",
+    "type": "split",
+    "children": [
+      {
+        "id": "1719d44632db6438",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9102f455ffe6cd8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MES系统/电炉LFRH连铸炉次信息调整.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "509dc260c9a71038",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MES系统/电炉LFRH连铸炉次信息调整.md",
+                "linksCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "77e91d334ba2b169",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "ece6efec42c1d553",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "dab30cdae0ecc79a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "MES系统/PDA-钢卷综合判定.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "cc57c234aaa8acb6",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "python-100-days/Python学习资源汇总.md"
+              },
+              "icon": "lucide-info",
+              "title": "笔记属性"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "93cd597cd65c7bab",
+  "lastOpenFiles": [
+    "python-100-days/更新日志.md",
+    "python-100-days/Day01-20/03.Python语言中的变量.md",
+    "python-100-days/Day01-20/02.第一个Python程序.md",
+    "01_basics/01.python基础知识.md",
+    "python-100-days/Day01-20/01.初识Python.md",
+    "notes/README.md",
+    "README.md",
+    "01_basics/README.md",
+    "python-100-days/Day01-20/res/day01/disable_path_depth_limit.png",
+    "02_core/README.md",
+    "Work-Vault/01_Projects/南方东海质检系统/01_主线开发/test.md",
+    "Work-Vault/01_Projects/南方东海质检系统/01_主线开发/PROJ-1024_订单导出异步化.md",
+    "Work-Vault/00_Dashboard.md",
+    "Work-Vault/01_Projects/南方东海质检系统/test.md",
+    "Work-Vault/01_Projects/Project-C_用户中心/90_已归档/2026-Q4/HOTFIX-20261124_用户中心空指针异常修复.md",
+    "Work-Vault/README_使用指南.md",
+    "Work-Vault/01_Projects/南方东海质检系统/02_测试中/NFDHQC-194_新增质保书模板管理页面.md",
+    "Work-Vault/01_Projects/南方东海质检系统/02_测试中/PROJ-1018_支付回调幂等改造.md",
+    "质检系统/质检进度-检验时长问题.md",
+    "Work-Vault/01_Projects/南方东海质检系统/_项目主页_交易订单.md",
+    "MES系统/最大值限制.md",
+    "Work-Vault/01_Projects/质检系统",
+    "Work-Vault/01_Projects/MES系统",
+    "Work-Vault/99_Templates/模板_需求单.md",
+    "Work-Vault/99_Templates/模板_项目主页.md",
+    "Work-Vault/99_Templates/模板_线上Hotfix.md",
+    "Work-Vault/99_Templates/模板_月度运维台账.md",
+    "Work-Vault/99_Templates/模板_每日日志.md",
+    "Work-Vault/99_Templates/模板_周一发版单.md",
+    "Work-Vault/99_Templates",
+    "Work-Vault/04_Daily_Log",
+    "Work-Vault/03_Ops_Ledger",
+    "Work-Vault/02_Releases/2026",
+    "Work-Vault/02_Releases",
+    "Work-Vault/01_Projects/Project-C_用户中心/90_已归档/2026-Q4",
+    "Work-Vault/01_Projects/Project-C_用户中心/90_已归档",
+    "Work-Vault/01_Projects/Project-C_用户中心/04_待排期",
+    "未命名.canvas"
+  ]
+}

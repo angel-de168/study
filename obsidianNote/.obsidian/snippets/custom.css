@@ -1,0 +1,18 @@
+ /* 自定义Java代码块颜色 */
+  pre[data-language="java"] {
+      background-color: #000000;     /* 背景色 (黑色) */
+      color: #a9b7c6;                /* 默认字体颜色 (IDEA Darcula 默认文字) */
+      border-left: 3px solid #ffc66d; /* 左侧边框颜色 (IDEA 类名/方法名的橙色) */
+      padding: 10px;                 /* 内边距 */
+  }
+
+  /* Java 语法高亮 —— 参照 IntelliJ IDEA Darcula 主题 */
+  pre[data-language="java"] .token.keyword     { color: #cc7832; }   /* 关键字: public/class/return/void... */
+  pre[data-language="java"] .token.string      { color: #6a8759; }   /* 字符串与字符 */
+  pre[data-language="java"] .token.number      { color: #6897bb; }   /* 数字 */
+  pre[data-language="java"] .token.comment     { color: #629755; font-style: italic; } /* 注释 */
+  pre[data-language="java"] .token.annotation  { color: #bbb529; }   /* 注解: @Override/@Deprecated */
+  pre[data-language="java"] .token.class-name  { color: #ffc66d; }   /* 类名/接口名/泛型类型 */
+  pre[data-language="java"] .token.function    { color: #ffc66d; }   /* 方法名 */
+  pre[data-language="java"] .token.operator    { color: #a9b7c6; }   /* 运算符 */
+  pre[data-language="java"] .token.punctuation { color: #a9b7c6; }   /* 分号、括号、大括号 */

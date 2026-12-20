@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "e21245e87f27c4c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "e05dd9ecf6cfee58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a04de8e8e12c993f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "每日学习/2026-12-17_GitHub首页.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-17_GitHub首页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8ba37b45676785e3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1a14bb284a16d02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc155d3f9cec53ba",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "6c8fdc7d60aa4097",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "7eaf35682449aca4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "213bde56a90f8bcb",
+    "type": "split",
+    "children": [
+      {
+        "id": "d79761101c9ac7d1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba51bf5f233518ec",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01_Learning/专题_阶段0_基线诊断与认知协议.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "586974322e47ba06",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01_Learning/专题_阶段0_基线诊断与认知协议.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "54e61b35c7e5f4ae",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "7224f4c905885c19",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "de891b13f468de08",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01_Learning/专题_阶段0_基线诊断与认知协议.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a04de8e8e12c993f",
+  "lastOpenFiles": [
+    "我的生词本.md",
+    "00_学习目录.md",
+    "每日学习/2026-12-17_GitHub首页.md",
+    "01_Learning/专题_阶段0_基线诊断与认知协议.md",
+    "每日学习",
+    "_旧资料归档/99_Templates/模板_词汇句型实战单.md",
+    "_旧资料归档/99_Templates/模板_原始资料.md",
+    "_旧资料归档/99_Templates/模板_原子笔记.md",
+    "_旧资料归档/99_Templates/模板_学习专题.md",
+    "_旧资料归档/99_Templates/模板_MOC主题地图.md",
+    "_旧资料归档/99_Templates",
+    "_旧资料归档/04_Labs/stage1-vocab-grammar/2026-12-17_GitHub首页词汇与句型实战.md",
+    "_旧资料归档/04_Labs/stage1-vocab-grammar",
+    "_旧资料归档/04_Labs/README.md",
+    "_旧资料归档/04_Labs",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/en/threads/part-4/my-story/index.html",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/en/threads/part-4/my-story",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/en/threads/part-4",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/writing-evidence.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/weekly-review.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/writing-evidence.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/weekly-review.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/vocabulary-audit.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/startup-experiment.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/vocabulary-audit.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/startup-experiment.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/speaking-evidence.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/rhythm-ledger.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/speaking-evidence.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/rhythm-ledger.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/reading-evidence.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/reading-evidence.en.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets/reader-field-note.zh.md",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/templates-zh.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/templates-en.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/recovery-zh.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/projects-en.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/recovery-en.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/projects-zh.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/english-zh.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/english-en.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/ai-zh.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/assets/social/ai-en.png",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/feeds/updates.xml",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/en/threads",
+    "_旧资料归档/03_Library/English-level-up-tips/docs/public/downloads/worksheets"
+  ]
+}

@@ -1,0 +1,14 @@
+# Obsidian 临时状态文件
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.trash/
+
+# 实战沙盒（避免嵌套 .git 仓库与笔记库冲突）
+03_实战沙盒/*
+!03_实战沙盒/README.md
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
